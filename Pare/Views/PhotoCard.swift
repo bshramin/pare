@@ -15,7 +15,15 @@ struct PhotoCard: View {
 
     var body: some View {
         ZStack {
+            // Blurred fill behind the photo instead of black letterbox bars.
+            // Kept in an overlay so the fill image can't affect the card's size.
             Color.black
+                .overlay {
+                    AssetImage(asset: asset, targetSize: ImageLoader.thumbnailSize, contentMode: .fill, showsProgress: false)
+                        .blur(radius: 30)
+                        .overlay(Color.black.opacity(0.25))
+                }
+                .clipped()
             AssetImage(asset: asset, targetSize: ImageLoader.cardSize, contentMode: .fit)
             if let player {
                 PlayerView(player: player)
