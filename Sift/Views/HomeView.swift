@@ -3,6 +3,7 @@ import SwiftUI
 struct HomeView: View {
     @Environment(PhotoLibrary.self) private var library
     @State private var showTrash = false
+    @State private var showAbout = false
     @State private var confirmReset = false
 
     var body: some View {
@@ -13,6 +14,7 @@ struct HomeView: View {
                 .toolbar {
                     ToolbarItem(placement: .topBarLeading) {
                         Menu {
+                            Button("About & Tip Jar", systemImage: "heart") { showAbout = true }
                             Button("Reset Progress", systemImage: "arrow.counterclockwise", role: .destructive) {
                                 confirmReset = true
                             }
@@ -25,6 +27,7 @@ struct HomeView: View {
                     }
                 }
                 .sheet(isPresented: $showTrash) { TrashView() }
+                .sheet(isPresented: $showAbout) { AboutView() }
                 .confirmationDialog("Reset progress?", isPresented: $confirmReset, titleVisibility: .visible) {
                     Button("Reset", role: .destructive) { library.decisions.resetKept() }
                 } message: {
@@ -80,6 +83,9 @@ struct HomeView: View {
                         }
                     }
                 }
+                Section {
+                    SupportRow { showAbout = true }
+                }
             }
         }
     }
@@ -113,6 +119,32 @@ struct StatsHeader: View {
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)
+    }
+}
+
+struct SupportRow: View {
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                Image(systemName: "heart.fill")
+                    .font(.title2)
+                    .foregroundStyle(.pink)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Support Sift").font(.headline)
+                    Text("Free and ad-free, made by one person.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.tertiary)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 }
 

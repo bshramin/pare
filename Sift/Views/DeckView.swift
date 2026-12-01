@@ -50,6 +50,7 @@ struct DeckView: View {
     @State private var offset: CGSize = .zero
     @State private var isFlinging = false
     @State private var showTrash = false
+    @State private var showAbout = false
 
     private let swipeThreshold: CGFloat = 110
 
@@ -69,6 +70,7 @@ struct DeckView: View {
             }
         }
         .sheet(isPresented: $showTrash) { TrashView() }
+        .sheet(isPresented: $showAbout) { AboutView() }
         .task {
             if model == nil { model = DeckModel(assets: library.deckAssets(for: source)) }
         }
@@ -82,8 +84,12 @@ struct DeckView: View {
 
             ZStack {
                 if model.isFinished {
-                    FinishedView(trashCount: library.decisions.trashIDs.count) { showTrash = true }
-                        .transition(.opacity)
+                    FinishedView(
+                        trashCount: library.decisions.trashIDs.count,
+                        onReview: { showTrash = true },
+                        onTip: { showAbout = true }
+                    )
+                    .transition(.opacity)
                 }
                 ForEach(model.visible, id: \.localIdentifier) { asset in
                     let isTop = asset.localIdentifier == model.current?.localIdentifier
@@ -214,6 +220,7 @@ private struct SwipeOverlay: View {
 private struct FinishedView: View {
     let trashCount: Int
     let onReview: () -> Void
+    let onTip: () -> Void
 
     var body: some View {
         ContentUnavailableView {
@@ -228,6 +235,9 @@ private struct FinishedView: View {
                     .buttonStyle(.borderedProminent)
                     .tint(.red)
             }
+            Button("Enjoying Sift? Leave a tip 💜", action: onTip)
+                .font(.subheadline)
+                .padding(.top, 8)
         }
     }
 }

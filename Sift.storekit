@@ -1,0 +1,83 @@
+{
+  "identifier" : "5A1F7C11",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6743000001",
+      "localizations" : [
+        {
+          "description" : "Buy the developer a coffee.",
+          "displayName" : "Coffee",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.amin.Sift.tip.small",
+      "referenceName" : "Tip Small",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "6743000002",
+      "localizations" : [
+        {
+          "description" : "Buy the developer a slice of pizza.",
+          "displayName" : "Pizza Slice",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.amin.Sift.tip.medium",
+      "referenceName" : "Tip Medium",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6743000003",
+      "localizations" : [
+        {
+          "description" : "Buy the developer lunch.",
+          "displayName" : "Lunch",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.amin.Sift.tip.large",
+      "referenceName" : "Tip Large",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6743000004",
+      "localizations" : [
+        {
+          "description" : "A big thank-you that covers a month of developer costs.",
+          "displayName" : "Big Thanks",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.amin.Sift.tip.huge",
+      "referenceName" : "Tip Huge",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
