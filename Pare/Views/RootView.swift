@@ -23,7 +23,7 @@ struct WelcomeView: View {
             Image(systemName: "rectangle.stack.fill")
                 .font(.system(size: 72))
                 .foregroundStyle(.tint)
-            Text("Sift")
+            Text("Pare")
                 .font(.largeTitle.bold())
             Text("Clean up your camera roll one swipe at a time.\nSwipe left to delete, right to keep.")
                 .multilineTextAlignment(.center)
@@ -50,7 +50,7 @@ struct AccessDeniedView: View {
         ContentUnavailableView {
             Label("Photo Access Needed", systemImage: "photo.badge.exclamationmark")
         } description: {
-            Text("Sift needs access to your photo library. Turn it on in Settings.")
+            Text("Pare needs access to your photo library. Turn it on in Settings.")
         } actions: {
             Button("Open Settings") { openAppSettings() }
                 .buttonStyle(.borderedProminent)

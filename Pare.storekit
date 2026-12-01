@@ -15,7 +15,7 @@
           "locale" : "en_US"
         }
       ],
-      "productID" : "com.amin.Sift.tip.small",
+      "productID" : "com.amin.Pare.tip.small",
       "referenceName" : "Tip Small",
       "type" : "Consumable"
     },
@@ -30,7 +30,7 @@
           "locale" : "en_US"
         }
       ],
-      "productID" : "com.amin.Sift.tip.medium",
+      "productID" : "com.amin.Pare.tip.medium",
       "referenceName" : "Tip Medium",
       "type" : "Consumable"
     },
@@ -45,7 +45,7 @@
           "locale" : "en_US"
         }
       ],
-      "productID" : "com.amin.Sift.tip.large",
+      "productID" : "com.amin.Pare.tip.large",
       "referenceName" : "Tip Large",
       "type" : "Consumable"
     },
@@ -60,7 +60,7 @@
           "locale" : "en_US"
         }
       ],
-      "productID" : "com.amin.Sift.tip.huge",
+      "productID" : "com.amin.Pare.tip.huge",
       "referenceName" : "Tip Huge",
       "type" : "Consumable"
     }

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pare – Free Photo Cleaner</title>
+<meta name="description" content="Pare is a free, ad-free iPhone app to clean up your photo library by swiping. Swipe left to delete, right to keep.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f6f5fb; --card:#fff; --text:#1c1b22; --muted:#6b6878; --accent:#6a4cf5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121117; --card:#1d1b25; --text:#eeedf3; --muted:#a3a0b2; --accent:#9a85ff; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
+  .hero { text-align:center; margin-bottom:32px; }
+  .hero img { width:112px; height:112px; border-radius:25px; box-shadow:0 10px 30px rgba(80,60,200,.25); }
+  h1 { font-size:34px; margin:16px 0 4px; }
+  .tag { color:var(--muted); font-size:19px; margin:0; }
+  h2 { font-size:20px; margin:0 0 12px; }
+  .card { background:var(--card); border-radius:18px; padding:22px 24px; margin-bottom:16px; }
+  details { border-top:1px solid rgba(127,127,127,.18); padding:12px 0; }
+  details:first-of-type { border-top:none; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:8px 0 0; color:var(--muted); }
+  a { color:var(--accent); }
+  .muted { color:var(--muted); font-size:15px; }
+  ul { padding-left:20px; margin:0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="Pare app icon">
+    <h1>Pare</h1>
+    <p class="tag">Clean up your camera roll, one swipe at a time.<br>Free. No ads. No tracking.</p>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>Swipe <strong>left</strong> to add a photo to your delete list, <strong>right</strong> to keep it.</li>
+      <li>Review by month, newest first, or shuffled. Undo any swipe.</li>
+      <li>Check your delete list, then delete everything at once and see how much space you freed.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>FAQ</h2>
+    <details><summary>Is Pare really free?</summary><p>Yes. No ads, no subscriptions, nothing locked. Optional tips help cover Apple's $99/year developer fee, but they don't unlock anything.</p></details>
+    <details><summary>Where do deleted photos go?</summary><p>To your Recently Deleted album in the Photos app, where they stay for 30 days. You can recover them from there.</p></details>
+    <details><summary>Does Pare upload my photos?</summary><p>No. Everything happens on your iPhone. Pare has no servers and collects no data. See the <a href="privacy.html">privacy policy</a>.</p></details>
+    <details><summary>Pare doesn't show all my photos.</summary><p>You may have given Pare access to only some photos. Go to Settings → Privacy &amp; Security → Photos → Pare and choose Full Access.</p></details>
+    <details><summary>Can I start over?</summary><p>Yes. Tap ⋯ on the home screen and choose Reset Progress. Photos you kept will come back for review.</p></details>
+  </div>
+
+  <div class="card">
+    <h2>Contact &amp; support</h2>
+    <p style="margin:0">Found a bug or have an idea? <a href="https://github.com/bshramin/pare/issues">Open an issue on GitHub</a>.</p>
+  </div>
+
+  <p class="muted" style="text-align:center"><a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/bshramin/pare">Source code</a></p>
+</main>
+</body>
+</html>

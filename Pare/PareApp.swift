@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct SiftApp: App {
+struct PareApp: App {
     @State private var library = PhotoLibrary()
     @State private var tipJar = TipJar()
     @Environment(\.scenePhase) private var scenePhase

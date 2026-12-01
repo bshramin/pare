@@ -3,17 +3,17 @@ import StoreKit
 import SwiftUI
 
 /// Optional tips via consumable In-App Purchases. Tips unlock nothing.
-/// Product IDs must match the ones created in App Store Connect (and Sift.storekit for local testing).
+/// Product IDs must match the ones created in App Store Connect (and Pare.storekit for local testing).
 @MainActor
 @Observable
 final class TipJar {
     enum LoadState { case loading, loaded, unavailable }
 
     static let productIDs = [
-        "com.amin.Sift.tip.small",
-        "com.amin.Sift.tip.medium",
-        "com.amin.Sift.tip.large",
-        "com.amin.Sift.tip.huge",
+        "com.amin.Pare.tip.small",
+        "com.amin.Pare.tip.medium",
+        "com.amin.Pare.tip.large",
+        "com.amin.Pare.tip.huge",
     ]
 
     private(set) var products: [Product] = []
@@ -71,9 +71,9 @@ final class TipJar {
 
     static func emoji(for productID: String) -> String {
         switch productID {
-        case "com.amin.Sift.tip.small": "☕️"
-        case "com.amin.Sift.tip.medium": "🍕"
-        case "com.amin.Sift.tip.large": "🍱"
+        case "com.amin.Pare.tip.small": "☕️"
+        case "com.amin.Pare.tip.medium": "🍕"
+        case "com.amin.Pare.tip.large": "🍱"
         default: "🎁"
         }
     }

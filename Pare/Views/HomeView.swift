@@ -9,7 +9,7 @@ struct HomeView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle("Sift")
+                .navigationTitle("Pare")
                 .navigationDestination(for: DeckSource.self) { DeckView(source: $0) }
                 .toolbar {
                     ToolbarItem(placement: .topBarLeading) {
@@ -54,7 +54,7 @@ struct HomeView: View {
                             Label("Limited access", systemImage: "exclamationmark.triangle.fill")
                                 .font(.headline)
                                 .foregroundStyle(.orange)
-                            Text("Sift only sees the photos you picked. Allow full access to review everything.")
+                            Text("Pare only sees the photos you picked. Allow full access to review everything.")
                                 .font(.subheadline)
                                 .foregroundStyle(.secondary)
                             Button("Open Settings") { openAppSettings() }
@@ -132,7 +132,7 @@ struct SupportRow: View {
                     .font(.title2)
                     .foregroundStyle(.pink)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Support Sift").font(.headline)
+                    Text("Support Pare").font(.headline)
                     Text("Free and ad-free, made by one person.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)

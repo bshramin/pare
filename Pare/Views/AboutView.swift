@@ -53,7 +53,7 @@ struct AboutView: View {
                 .frame(width: 88, height: 88)
                 .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 .shadow(color: .black.opacity(0.15), radius: 8, y: 4)
-            Text("Sift").font(.title.bold())
+            Text("Pare").font(.title.bold())
             Text("Free. No ads. No tracking.")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
@@ -67,7 +67,7 @@ struct AboutView: View {
             Image(systemName: "sparkles")
                 .font(.title2)
                 .foregroundStyle(.tint)
-            Text("You've cleared **\(d.deletedCount.formatted()) item\(d.deletedCount == 1 ? "" : "s")** and freed **\(formatBytes(d.freedBytes))** with Sift.")
+            Text("You've cleared **\(d.deletedCount.formatted()) item\(d.deletedCount == 1 ? "" : "s")** and freed **\(formatBytes(d.freedBytes))** with Pare.")
                 .font(.subheadline)
             Spacer(minLength: 0)
         }
@@ -78,9 +78,9 @@ struct AboutView: View {
         VStack(alignment: .leading, spacing: 12) {
             Text("Hi, I'm the developer 👋")
                 .font(.headline)
-            Text("Sift is made by just me: one person, building it in my spare time. I made it because cleaning up your camera roll shouldn't mean paying for a subscription or sitting through ads.")
-            Text("Sift is free and I want to keep it that way. But keeping it alive isn't free: Apple charges **$99 every year** just to keep an app on the App Store, before any of my time.")
-            Text("If Sift helped you free up some space, a small tip covers those costs and keeps Sift free for everyone. It genuinely makes my day. 💜")
+            Text("Pare is made by just me: one person, building it in my spare time. I made it because cleaning up your camera roll shouldn't mean paying for a subscription or sitting through ads.")
+            Text("Pare is free and I want to keep it that way. But keeping it alive isn't free: Apple charges **$99 every year** just to keep an app on the App Store, before any of my time.")
+            Text("If Pare helped you free up some space, a small tip covers those costs and keeps Pare free for everyone. It genuinely makes my day. 💜")
         }
         .font(.subheadline)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -94,7 +94,7 @@ struct AboutView: View {
             case .loading:
                 ProgressView().frame(maxWidth: .infinity).padding()
             case .unavailable:
-                Text("Tips will be available once Sift is on the App Store. Thanks for thinking of it!")
+                Text("Tips will be available once Pare is on the App Store. Thanks for thinking of it!")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             case .loaded:
@@ -115,7 +115,7 @@ struct AboutView: View {
                     .font(.footnote.weight(.medium))
                     .foregroundStyle(.pink)
             }
-            Text("Tips are one-time and optional. They don't unlock anything; Sift is fully free either way.")
+            Text("Tips are one-time and optional. They don't unlock anything; Pare is fully free either way.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
@@ -132,7 +132,7 @@ struct AboutView: View {
                 requestReview()
             } label: {
                 HStack {
-                    Text("Rate Sift")
+                    Text("Rate Pare")
                     Spacer()
                     Image(systemName: "star.fill").foregroundStyle(.yellow)
                 }
@@ -217,7 +217,7 @@ private struct ThanksOverlay: View {
                     .font(.system(size: 64))
                     .scaleEffect(pop ? 1 : 0.4)
                 Text("Thank you!").font(.title2.bold())
-                Text("Your tip means a lot and helps keep Sift free and ad-free for everyone.")
+                Text("Your tip means a lot and helps keep Pare free and ad-free for everyone.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)

@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		5A1F00000000000000000001 /* Sift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A1F00000000000000000001 /* Pare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pare.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		5A1F00000000000000000002 /* Sift */ = {
+		5A1F00000000000000000002 /* Pare */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Sift;
+			path = Pare;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		5A1F00000000000000000004 = {
 			isa = PBXGroup;
 			children = (
-				5A1F00000000000000000002 /* Sift */,
+				5A1F00000000000000000002 /* Pare */,
 				5A1F00000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		5A1F00000000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5A1F00000000000000000001 /* Sift.app */,
+				5A1F00000000000000000001 /* Pare.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5A1F00000000000000000006 /* Sift */ = {
+		5A1F00000000000000000006 /* Pare */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5A1F00000000000000000007 /* Build configuration list for PBXNativeTarget "Sift" */;
+			buildConfigurationList = 5A1F00000000000000000007 /* Build configuration list for PBXNativeTarget "Pare" */;
 			buildPhases = (
 				5A1F00000000000000000008 /* Sources */,
 				5A1F00000000000000000003 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				5A1F00000000000000000002 /* Sift */,
+				5A1F00000000000000000002 /* Pare */,
 			);
-			name = Sift;
+			name = Pare;
 			packageProductDependencies = (
 			);
-			productName = Sift;
-			productReference = 5A1F00000000000000000001 /* Sift.app */;
+			productName = Pare;
+			productReference = 5A1F00000000000000000001 /* Pare.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5A1F0000000000000000000B /* Build configuration list for PBXProject "Sift" */;
+			buildConfigurationList = 5A1F0000000000000000000B /* Build configuration list for PBXProject "Pare" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5A1F00000000000000000006 /* Sift */,
+				5A1F00000000000000000006 /* Pare */,
 			);
 		};
 /* End PBXProject section */
@@ -182,9 +182,10 @@
 				DEVELOPMENT_TEAM = 435394W74Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Sift;
+				INFOPLIST_KEY_CFBundleDisplayName = Pare;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Sift shows your photos one at a time so you can decide what to keep and what to delete. Nothing leaves your device.";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Pare shows your photos one at a time so you can decide what to keep and what to delete. Nothing leaves your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -194,7 +195,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.amin.Sift;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amin.Pare;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -212,9 +213,10 @@
 				DEVELOPMENT_TEAM = 435394W74Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Sift;
+				INFOPLIST_KEY_CFBundleDisplayName = Pare;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Sift shows your photos one at a time so you can decide what to keep and what to delete. Nothing leaves your device.";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Pare shows your photos one at a time so you can decide what to keep and what to delete. Nothing leaves your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -224,7 +226,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.amin.Sift;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amin.Pare;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -235,7 +237,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5A1F00000000000000000007 /* Build configuration list for PBXNativeTarget "Sift" */ = {
+		5A1F00000000000000000007 /* Build configuration list for PBXNativeTarget "Pare" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5A1F0000000000000000000E /* Debug */,
@@ -244,7 +246,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5A1F0000000000000000000B /* Build configuration list for PBXProject "Sift" */ = {
+		5A1F0000000000000000000B /* Build configuration list for PBXProject "Pare" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5A1F0000000000000000000C /* Debug */,

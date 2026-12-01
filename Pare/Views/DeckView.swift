@@ -235,7 +235,7 @@ private struct FinishedView: View {
                     .buttonStyle(.borderedProminent)
                     .tint(.red)
             }
-            Button("Enjoying Sift? Leave a tip 💜", action: onTip)
+            Button("Enjoying Pare? Leave a tip 💜", action: onTip)
                 .font(.subheadline)
                 .padding(.top, 8)
         }
